@@ -88,13 +88,11 @@ I enjoy learning by building, experimenting with ideas, and understanding how th
 🧠 Curious by nature &nbsp; • &nbsp;
 🌱 Always learning
 
-<br><br>
+<br>
 
 *"Still figuring it out — but getting better at it every day."*
 
 </div>
-
-<br>
 
 <div align="center">
 
